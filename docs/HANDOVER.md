@@ -1,5 +1,7 @@
 # Repository handover
 
+> Historical handover: the review below describes the supplied snapshot before publication. For current release information, see [VERSION](../VERSION) and the [changelog](../CHANGELOG.md).
+
 ## Scope and decisions
 
 This review covers the **motion-control** application, not neighbouring predecessor projects or the standalone source attachment. The input contained **172 files**: a flat browser/Node/Python application plus `vendor/` and `reports/`. Git status, tags and remotes could not be read because the supplied folder was not in a Git worktree. No package manifest, lockfile, VERSION, ownership statement or project-wide license was found. The review copy was initialized locally on an empty main branch. No commit, tag, release, Git history rewrite, deployment or remote repository was created.

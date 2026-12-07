@@ -1,6 +1,10 @@
 # Changelog
 
-## [Unreleased]
+## Unreleased
+
+## 0.1.0 — 2026-12-08
+
+First numbered distribution. Includes the local control station, geographic field, four-platform sensor lab and classic motion prediction lab. No runtime changes relative to the initial repository import.
 
 ### Added
 - English and Arabic entry guides for the current station, geographic field, platform and classic lab.
