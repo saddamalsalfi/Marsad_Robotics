@@ -1,6 +1,6 @@
 # Repository handover
 
-> Historical handover: the review below describes the supplied snapshot before publication. For current release information, see [VERSION](../VERSION) and the [changelog](../CHANGELOG.md).
+> Historical handover: the review below describes the supplied snapshot before publication. For current release information, see [VERSION](../VERSION) and the [changelog](../CHANGELOG.md). For the subsequent licensing decision and academic credits, see [rights](RIGHTS.md) and [citation](../CITATION.cff).
 
 ## Scope and decisions
 

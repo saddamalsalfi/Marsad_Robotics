@@ -76,6 +76,18 @@ In the **classic** held-out benchmark (36 runs, 3,276 frames), the top-ranked me
 
 **If the scene is blank:** unpack all files together and check WebGL support. **If online maps fail:** use the bundled street plan; check the key’s origin restrictions for Google, or the upstream response for OSM. A disconnected road graph need not yield a valid route. [Geographic walkthrough](docs/guides/GEO-CAMERAS-AR.md) · [Station operator guide](docs/guides/GUIDE-EN.md).
 
+## Developer, course and citation
+
+**[Saddam Al-Slfi](https://orcid.org/0000-0002-4006-0193)¹²** — Project developer and corresponding author.
+Email: [saddamalsalfi@qau.edu.ye](mailto:saddamalsalfi@qau.edu.ye) · ORCID: [0000-0002-4006-0193](https://orcid.org/0000-0002-4006-0193)
+
+1. Master's Student in Computer Science and Artificial Intelligence, Faculty of Computer and Information Technology, Sana'a University, Sana'a, Yemen.
+2. Computer and Information Technology Development Unit, Queen Arwa University, Sana'a, Yemen.
+
+This project was submitted for the **Robotics and Perception** course under the supervision of **[Dr. Marwa Al-Hadi](https://orcid.org/0009-0000-4839-2523)**, Course Instructor (Robotics and Perception) and Research Supervisor, Faculty of Computer and Information Technology, Sana'a University, Sana'a, Yemen.
+
+**Cite the software:** Al-Slfi, S. (2026). *Marsad Robotics: Robot Control and Object Tracking Simulator* (Version 0.1.0) [Computer software]. [GitHub release](https://github.com/saddamalsalfi/Marsad_Robotics/releases/tag/v0.1.0). Machine-readable citation: [CITATION.cff](CITATION.cff).
+
 ## Status, rights and next steps
 
-Current release: **[v0.1.0](https://github.com/saddamalsalfi/Marsad_Robotics/releases/tag/v0.1.0)**, the first versioned distribution of Marsad. The repository version is recorded in [VERSION](VERSION). **No project-wide license has been approved.** Three.js and OSM have [separate notices and obligations](docs/RIGHTS.md). Authors and citation metadata await confirmation. Proposed, not implemented: reduce crossing ID switches; add routine browser coverage to hosted CI. [Changelog](CHANGELOG.md) · [Security](SECURITY.md) · [Repository review](docs/HANDOVER.md).
+Current release: **[v0.1.0](https://github.com/saddamalsalfi/Marsad_Robotics/releases/tag/v0.1.0)**, the first versioned distribution of Marsad. The repository version is recorded in [VERSION](VERSION). Code owned by Saddam Al-Slfi is licensed under the [MIT License](LICENSE). Third-party libraries, map data and other materials are not relicensed; see [licensing scope and notices](docs/RIGHTS.md). Proposed, not implemented: reduce crossing ID switches; add routine browser coverage to hosted CI. [Changelog](CHANGELOG.md) · [Security](SECURITY.md) · [Repository review](docs/HANDOVER.md).

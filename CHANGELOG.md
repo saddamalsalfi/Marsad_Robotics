@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Added the MIT license for code owned by Saddam Al-Slfi and documented third-party exclusions.
+- Added bilingual developer, affiliation and supervision credits, with a CITATION.cff for the software.
+
 ## 0.1.0 — 2026-12-08
 
 First numbered distribution. Includes the local control station, geographic field, four-platform sensor lab and classic motion prediction lab. No runtime changes relative to the initial repository import.
