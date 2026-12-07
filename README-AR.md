@@ -68,7 +68,7 @@ node scripts/report.js
 
 قُدّم المشروع لمقرر **Robotics and Perception (الروبوتات والإدراك)** تحت إشراف **[د. مروة الهادي (Dr. Marwa Al-Hadi)](https://orcid.org/0009-0000-4839-2523)**، مدرّسة المقرر والمشرفة البحثية في كلية الحاسوب وتكنولوجيا المعلومات، جامعة صنعاء، صنعاء، اليمن.
 
-**للاستشهاد بالبرنامج:** Al-Slfi, S. (2026). *Marsad Robotics: Robot Control and Object Tracking Simulator* (Version 0.1.1) [Computer software]. [إصدار GitHub](https://github.com/saddamalsalfi/Marsad_Robotics/releases/tag/v0.1.1). تتوفر البيانات بصيغة قابلة للقراءة آليًا في [CITATION.cff](CITATION.cff).
+**للاستشهاد بالبرنامج:** Al-Slfi, S. (2026). *Marsad Robotics: Robot Control and Object Tracking Simulator* (Version 0.1.1) [Computer software]. [إصدار GitHub](https://github.com/saddamalsalfi/Marsad_Robotics/releases/tag/v0.1.1). معرّف إصدار مَرصد المؤرشف في Zenodo: [10.5281/zenodo.24955903](https://doi.org/10.5281/zenodo.24955903). معرّف جميع الإصدارات: [10.5281/zenodo.24955902](https://doi.org/10.5281/zenodo.24955902). تتوفر البيانات بصيغة قابلة للقراءة آليًا في [CITATION.cff](CITATION.cff).
 
 ## الحالة والحقوق والخطوة التالية
 

@@ -86,7 +86,7 @@ Email: [saddamalsalfi@qau.edu.ye](mailto:saddamalsalfi@qau.edu.ye) · ORCID: [00
 
 This project was submitted for the **Robotics and Perception** course under the supervision of **[Dr. Marwa Al-Hadi](https://orcid.org/0009-0000-4839-2523)**, Course Instructor (Robotics and Perception) and Research Supervisor, Faculty of Computer and Information Technology, Sana'a University, Sana'a, Yemen.
 
-**Cite the software:** Al-Slfi, S. (2026). *Marsad Robotics: Robot Control and Object Tracking Simulator* (Version 0.1.1) [Computer software]. [GitHub release](https://github.com/saddamalsalfi/Marsad_Robotics/releases/tag/v0.1.1). Machine-readable citation: [CITATION.cff](CITATION.cff).
+**Cite the software:** Al-Slfi, S. (2026). *Marsad Robotics: Robot Control and Object Tracking Simulator* (Version 0.1.1) [Computer software]. [GitHub release](https://github.com/saddamalsalfi/Marsad_Robotics/releases/tag/v0.1.1). Archived version (Zenodo DOI): [10.5281/zenodo.24955903](https://doi.org/10.5281/zenodo.24955903). All versions: [10.5281/zenodo.24955902](https://doi.org/10.5281/zenodo.24955902). Machine-readable citation: [CITATION.cff](CITATION.cff).
 
 ## Status, rights and next steps
 
