@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 0.1.1 — 2026-12-08
+
+Citation and licensing update for archiving with Zenodo. No simulator runtime changes.
+
 - Added the MIT license for code owned by Saddam Al-Slfi and documented third-party exclusions.
 - Added bilingual developer, affiliation and supervision credits, with a CITATION.cff for the software.
 

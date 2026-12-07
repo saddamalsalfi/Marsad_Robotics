@@ -68,8 +68,8 @@ node scripts/report.js
 
 قُدّم المشروع لمقرر **Robotics and Perception (الروبوتات والإدراك)** تحت إشراف **[د. مروة الهادي (Dr. Marwa Al-Hadi)](https://orcid.org/0009-0000-4839-2523)**، مدرّسة المقرر والمشرفة البحثية في كلية الحاسوب وتكنولوجيا المعلومات، جامعة صنعاء، صنعاء، اليمن.
 
-**للاستشهاد بالبرنامج:** Al-Slfi, S. (2026). *Marsad Robotics: Robot Control and Object Tracking Simulator* (Version 0.1.0) [Computer software]. [إصدار GitHub](https://github.com/saddamalsalfi/Marsad_Robotics/releases/tag/v0.1.0). تتوفر البيانات بصيغة قابلة للقراءة آليًا في [CITATION.cff](CITATION.cff).
+**للاستشهاد بالبرنامج:** Al-Slfi, S. (2026). *Marsad Robotics: Robot Control and Object Tracking Simulator* (Version 0.1.1) [Computer software]. [إصدار GitHub](https://github.com/saddamalsalfi/Marsad_Robotics/releases/tag/v0.1.1). تتوفر البيانات بصيغة قابلة للقراءة آليًا في [CITATION.cff](CITATION.cff).
 
 ## الحالة والحقوق والخطوة التالية
 
-الإصدار الحالي: **[v0.1.0](https://github.com/saddamalsalfi/Marsad_Robotics/releases/tag/v0.1.0)**، أول نسخة مرقّمة من مَرصد. ملف [VERSION](VERSION) هو مرجع رقم الإصدار. يسري [ترخيص MIT](LICENSE) على الكود الذي يملك Saddam Al-Slfi حقوقه. لا يغيّر هذا ترخيص المكتبات الخارجية أو بيانات الخرائط أو المواد الأخرى؛ انظر [نطاق الترخيص والإشعارات](docs/RIGHTS.md). من المقترحات، لا الميزات المنفذة: تقليل تبدل المعرّفات عند التقاطع وإضافة اختبار المتصفح إلى CI المستضاف. [سجل الإصدارات](CHANGELOG.md) · [الأمان](SECURITY.md) · [تقرير المراجعة](docs/HANDOVER.md).
+الإصدار الحالي: **[v0.1.1](https://github.com/saddamalsalfi/Marsad_Robotics/releases/tag/v0.1.1)**، ويشمل هذا التحديث بيانات الاستشهاد الأكاديمي والترخيص. ملف [VERSION](VERSION) هو مرجع رقم الإصدار. يسري [ترخيص MIT](LICENSE) على الكود الذي يملك Saddam Al-Slfi حقوقه. لا يغيّر هذا ترخيص المكتبات الخارجية أو بيانات الخرائط أو المواد الأخرى؛ انظر [نطاق الترخيص والإشعارات](docs/RIGHTS.md). من المقترحات، لا الميزات المنفذة: تقليل تبدل المعرّفات عند التقاطع وإضافة اختبار المتصفح إلى CI المستضاف. [سجل الإصدارات](CHANGELOG.md) · [الأمان](SECURITY.md) · [تقرير المراجعة](docs/HANDOVER.md).

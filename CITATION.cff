@@ -2,10 +2,10 @@ cff-version: "1.2.0"
 message: "If you use Marsad Robotics in your research or teaching, please cite the software using the metadata below."
 type: software
 title: "Marsad Robotics: Robot Control and Object Tracking Simulator"
-version: "0.1.0"
+version: "0.1.1"
 date-released: "2026-12-08"
 repository-code: "https://github.com/saddamalsalfi/Marsad_Robotics"
-url: "https://github.com/saddamalsalfi/Marsad_Robotics/releases/tag/v0.1.0"
+url: "https://github.com/saddamalsalfi/Marsad_Robotics/releases/tag/v0.1.1"
 authors:
   - given-names: "Saddam"
     family-names: "Al-Slfi"
