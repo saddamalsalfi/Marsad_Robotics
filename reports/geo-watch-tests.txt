@@ -1,0 +1,7 @@
+aden walker arrived 72.3 s 161.8 m detours=0 contact-guard=0 clear/braking/yield/arrived
+aden cycle arrived 68.7 s 161.8 m detours=0 contact-guard=0 clear/braking/yield/arrived
+aden barrier arrived 87.0 s 161.8 m detours=0 contact-guard=0 clear/braking/yield/noAlternative/arrived
+paris walker arrived 69.8 s 159.8 m detours=0 contact-guard=0 clear/braking/yield/arrived
+paris cycle arrived 66.1 s 159.8 m detours=0 contact-guard=0 clear/braking/arrived
+paris barrier arrived 152.8 s 368.7 m detours=1 contact-guard=0 clear/braking/yield/detour/arrived
+PASS 6 seeded missions, occluded returns suppressed, aging tracks expire, scan fault holds and resumes, fog ranges bounded. Simulation only.

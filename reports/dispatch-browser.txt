@@ -1,0 +1,3 @@
+Clicked point reached: وصل ◎ -40.4, -22.9 / 0 m
+Storm active 0.9 م/ث عاصفة · مدى المسح المخفّض 6 م
+PASS pointer-to-map destination, preview, off-road confirmation, invalid coordinates, real arrival, live retarget, fault recovery, storm cap, cancel, EN and mobile.

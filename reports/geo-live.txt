@@ -1,0 +1,1 @@
+LIVE OSM import via loopback: 300 x 300 m in Aden / بيانات جُلبت من OSM الآن · 112 مقطع طريق · 272 مبنى / routed. No Google key used.

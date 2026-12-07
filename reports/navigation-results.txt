@@ -1,0 +1,6 @@
+patrol open arrived | 233.8 m | 74.9 s | replans=0 | clearance(center to obstacle)=1.12 m
+patrol blocked arrived | 301.6 m | 103.9 s | replans=1 | clearance(center to obstacle)=1.12 m | detected at 21.0 s
+survey open arrived | 165.3 m | 54.5 s | replans=0 | clearance(center to obstacle)=0.94 m
+survey blocked arrived | 233.6 m | 82.3 s | replans=1 | clearance(center to obstacle)=0.94 m | detected at 52.2 s
+docks open arrived | 116.4 m | 36.6 s | replans=0 | clearance(center to obstacle)=2.28 m
+docks blocked arrived | 160.5 m | 57.5 s | replans=1 | clearance(center to obstacle)=1.67 m | detected at 21.0 s

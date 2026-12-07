@@ -1,0 +1,30 @@
+'use strict';
+const {root, outputs} = require('../scripts/paths.cjs');
+// Optional browser integration test. Node >=22, Chromium/Edge locally installed.
+const {spawn}=require('node:child_process'),fs=require('node:fs'),os=require('node:os'),path=require('node:path'),{pathToFileURL}=require('node:url'),assert=require('node:assert/strict');
+const exe=process.env.CHROME_BIN||'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
+(async()=>{let dir=fs.mkdtempSync(path.join(os.tmpdir(),'motion-lab-test-')),p=spawn(exe,['--headless=new','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--disable-extensions','--no-first-run','--disable-background-networking','--remote-debugging-port=0','--user-data-dir='+dir,'about:blank'],{stdio:'ignore',windowsHide:true}),socket;
+try{let port;for(let i=0;i<140;i++){await new Promise(r=>setTimeout(r,100));try{port=fs.readFileSync(path.join(dir,'DevToolsActivePort'),'utf8').split('\n')[0];break}catch{}}assert(port,'debugging port');let tabs=await(await fetch('http://127.0.0.1:'+port+'/json/list')).json();socket=new WebSocket(tabs.find(t=>t.type==='page').webSocketDebuggerUrl);await new Promise((r,j)=>{socket.onopen=r;socket.onerror=j});let id=0,pending=new Map(),faults=[];
+socket.onmessage=e=>{let m=JSON.parse(e.data);if(m.method==='Runtime.exceptionThrown')faults.push(m.params.exceptionDetails.text);if(m.id&&pending.has(m.id)){let [r,j]=pending.get(m.id);pending.delete(m.id);m.error?j(Error(m.error.message)):r(m.result)}};
+function send(method,params={}){return new Promise((r,j)=>{let n=++id;pending.set(n,[r,j]);socket.send(JSON.stringify({id:n,method,params}))})}
+async function ev(expression){let v=await send('Runtime.evaluate',{expression,returnByValue:true});assert(!v.exceptionDetails,v.exceptionDetails?.text);return v.result.value}
+await send('Runtime.enable');await send('Emulation.setDeviceMetricsOverride',{width:1366,height:768,deviceScaleFactor:1,mobile:false});await send('Page.navigate',{url:pathToFileURL(path.join(root,'index.html')).href+'?paused=1&scene=street'});
+
+
+for(let i=0;i<150;i++){await new Promise(r=>setTimeout(r,100));if(await ev("!!document.querySelector('#pause')?.onclick"))break}assert(await ev("!!document.querySelector('#pause').onclick"),JSON.stringify(faults));
+let click=id=>ev("document.getElementById("+JSON.stringify(id)+").click()"),read=id=>ev("document.getElementById("+JSON.stringify(id)+").textContent"),sel=(id,val)=>ev("(()=>{let e=document.getElementById("+JSON.stringify(id)+");e.value="+JSON.stringify(val)+";e.dispatchEvent(new Event('change'))})()");
+let shot=async n=>{let s=await send('Page.captureScreenshot',{format:'png'});fs.writeFileSync(path.join(outputs,n+'.png'),Buffer.from(s.data,'base64'))};
+await click('missionMap');assert(await ev("document.querySelector('#routeDesk').open"));
+await sel('rdSite','dock');assert((await read('rdPreview')).includes('المعاينة'));await shot('dispatch-ar');
+let coords=async(x,y)=>ev("(()=>{let a=document.querySelector('#rdX'),b=document.querySelector('#rdY');a.value="+x+";b.value="+y+";b.dispatchEvent(new Event('input'))})()");
+await coords(-12,10);assert((await read('rdPin')).includes('خارج الطريق'));assert((await read('rdSend')).includes('تأكيد'));await coords(170,0);assert(await ev("document.querySelector('#rdSend').disabled"));
+let cv=await ev("(()=>{let c=document.querySelector('#rdCanvas'),r=c.getBoundingClientRect(),w=r.width,h=r.height,s=Math.min((w-16)/251,(h-16)/129);return {x:r.x+w/2+(-40.4-38.5)*s,y:r.y+h/2-(-23-12.5)*s}})()");
+for(let type of ['mousePressed','mouseReleased'])await send('Input.dispatchMouseEvent',{type,button:'left',clickCount:1,...cv});
+assert(Math.abs(await ev("+document.querySelector('#rdX').value")+40.4)<.55);
+await ev("document.querySelector('#rdSend').click();document.querySelector('#pause').click()");
+assert.equal(await ev("document.querySelector('#mission').value"),'point');await click('plus');await click('plus');console.log('Clicked point reached:',await read('mode'),await read('goal'));assert.equal(await read('mode'),'وصل');
+await click('missionMap');await sel('rdSite','sun');let old=await read('stamp');await ev("document.querySelector('#rdSend').click();document.querySelector('#pause').click()");assert.equal(await read('stamp'),old);await click('telemetry');await click('sw-laser');await click('step');assert.equal(await read('mode'),'توقف احترازي');await click('sw-laser');await click('step');assert.notEqual(await read('mode'),'توقف احترازي');await click('telemetry');
+await sel('weather','storm');await click('plus');console.log('Storm active',await read('vel'),await read('situation'));assert(parseFloat(await read('vel'))<=.94);
+await click('missionMap');await click('rdCancel');await click('rdClose');await click('step');assert.equal(await read('mode'),'في انتظار مهمة');
+await sel('language','en');await click('missionMap');assert.equal(await read('rdTitle'),'Mission dispatch');await sel('rdSite','water');await click('rdIn');await click('rdFit');await shot('dispatch-en');await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});await new Promise(r=>setTimeout(r,300));assert(await ev("(()=>{let d=document.querySelector('#routeDesk').getBoundingClientRect(),c=document.querySelector('#rdCanvas');return d.left>=0&&d.right<=innerWidth+1&&d.bottom<=innerHeight+1&&c.clientHeight>70})()"));await shot('dispatch-mobile');assert.deepEqual(faults,[]);console.log('PASS pointer-to-map destination, preview, off-road confirmation, invalid coordinates, real arrival, live retarget, fault recovery, storm cap, cancel, EN and mobile.');}finally{if(socket?.readyState===1){socket.send(JSON.stringify({id:99999,method:"Browser.close"}));await new Promise(r=>setTimeout(r,450));socket.close()}if(p.exitCode===null)p.kill();setTimeout(()=>{try{fs.rmSync(dir,{recursive:true,force:true,maxRetries:3,retryDelay:150})}catch{}},500)}})().catch(e=>{console.error(e);process.exitCode=1});
+

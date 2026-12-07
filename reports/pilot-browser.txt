@@ -1,0 +1,2 @@
+Ground: manual forward/turn/pointer reverse, release stop, focus loss, E-stop latch, lidar interlock and handback PASS.
+Fleet: aerial climb, subsea dive, mobile viewport, AR/EN, mission resumes PASS.

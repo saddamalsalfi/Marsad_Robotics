@@ -1,0 +1,20 @@
+# What each simulator knows
+
+Marsad has several independently initialized pages, not a single sensor model shared by every experiment. The station chooser in [geo-entry.js](../geo-entry.js) loads the local station controller or navigates to the geographic field. A saved UI language does not transfer a mission, track history or destination between pages.
+
+| Pipeline | Inputs and processing | Output and boundary |
+|---|---|---|
+| Classic | [world.js](../world.js) generates RGB, aligned metric depth and estimated odometry. [robot.js](../robot.js) pairs timestamps, segments connected components, back-projects to the ground plane, associates observations and fits velocity. Observed lane paint supplies route hypotheses. | Track history, current direction, relative weights and forecasts; [evaluation.js](../evaluation.js) matches them to delayed simulated truth. Relative weights are not calibrated probabilities. |
+| Local station | [atlas.js](../atlas.js) supplies route planning; field, optics and clearance modules simulate events, observations and braking. [volume.js](../volume.js) estimates metric cuboids from visible depth and size priors. | WebGL operator cameras and telemetry, manual handover, dispatch and incident ledger. A sensor fault may remove a reading rather than make its value zero. |
+| Platform lab | [fleet-core.js](../fleet-core.js) advances kinematic missions; [fleet-catalog.js](../fleet-catalog.js) names instruments; sample generation depends on platform, conditions and instrument state. | Timed observations and three-station sample records per mission; modeled instruments, not hardware drivers. [Bilingual catalogue reference](../data/sensor-reference.md). |
+| Geographic | [geo-core.js](../geo-core.js) projects coordinates to a local east/north plane and builds a connected road graph. [geo-watch.js](../geo-watch.js) models foreground range returns, occlusion, track expiry, short forecasts and the obstacle controller. | Route-following pose, brake/yield/detour state and observation history. [geo-observer.js](../geo-observer.js) renders camera views and map annotations. Semantic labels are simulated; no trained RGB detector. |
+
+## Geographic data card
+
+[geo-samples.js](../geo-samples.js) contains two small **snapshots**, Aden/Crater and Paris/Le Marais. Each site has `lat`, `lng`, `r` (half-width, metres), bilingual name, source and ways. A way has an OSM `id`, selected tags `t` and ordered `nd` tuples **[node ID, latitude, longitude]**. Shared node IDs preserve connectivity; nearby lines are not necessarily connected. Projection and clipping precede routing. Insufficient or disconnected data can prevent a mission. Buildings are approximated; this is not a surveyed accessibility map. The optional local endpoint returns raw OSM JSON, **not** this packed schema. [Source, acquisition process, region bounds and attribution](guides/GEO-DATA.md).
+
+## Evaluation card
+
+There are no learned weights or training commands. Run `node scripts/benchmark.js --dev` for seeds 17 and 21; omit the flag for held-out seeds 617, 684, 729, 803, 916 and 987. Each of six motion families runs for 9 simulated seconds at 10 Hz. The evaluator uses the same observations and tracking for both predictors. ADE averages position error over the requested horizon; FDE is terminal error. “Best later” selects one whole candidate by minimum ADE and reports that candidate’s FDE, not a pointwise minimum. Behaviour F1 is separate from geometric error. See [raw held-out scores](../reports/held-out.json), [per-class results](../reports/RESULTS.md) and [classic protocol](guides/CLASSIC-AR.md). No end-to-end real-camera precision, energy or GPU-throughput benchmark is established.
+
+Geographic replay is a separate check: six seed-12 routes on the two bundled maps combine walking, cycling and barriers. The [recorded log](../reports/geo-watch-tests.txt) reports arrivals and interventions, **not** perception accuracy. No real participant, vehicle, weather feed or physical robot is connected.

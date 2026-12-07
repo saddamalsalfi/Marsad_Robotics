@@ -1,0 +1,1 @@
+PASS map dispatch (-38.6,-23), manual motion, same point mission, monotonic clock, autonomous arrival after handback.

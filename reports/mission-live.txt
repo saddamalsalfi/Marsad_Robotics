@@ -1,0 +1,12 @@
+T+ 016.0 s Following lane ◎ 23.0, -23.0 / 39 m
+T+ 032.0 s Following lane ◎ 23.0, -23.0 / 94 m
+T+ 048.0 s Following lane ◎ 23.0, -23.0 / 44 m
+T+ 064.0 s Arrived ◎ 23.0, -23.0 / 0 m
+Live mission: Arrived and stopped · (23.0, -23.0) · 0.0 m remaining · 1 detours journal: 62.9 s · Arrived and stopped29.1 s · Resumed travel28.7 s · Yielding to crossing traffic28.5 s · Resumed travel28.5 s · Yielding to crossing traffic28.0 s · Chose a detour / CD seen: [
+  'Following lane',
+  'Waiting for signal',
+  'Yielding',
+  'Aligning',
+  'Arrived'
+]
+PASS end-to-end dispatch through live RGB-D crossing, barrier detour and arrival.

@@ -1,0 +1,2 @@
+Aden WebGL/route complete: 158.1 m 65.5 s
+PASS region gate, offline presets, zero time before start, route preview/arrival, 3D chase, pause, takeover/return, bilingual mobile, empty Google key and network failure without stale mission.

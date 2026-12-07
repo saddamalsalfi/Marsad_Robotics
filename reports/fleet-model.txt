@@ -1,0 +1,9 @@
+factory | nominal | 3/3 samples | 24.90 simulated s
+factory | disturbed | 3/3 samples | 40.05 simulated s
+farm | nominal | 3/3 samples | 21.80 simulated s
+farm | disturbed | 3/3 samples | 21.80 simulated s
+air | nominal | 3/3 samples | 22.05 simulated s
+air | disturbed | 3/3 samples | 21.30 simulated s
+sea | nominal | 3/3 samples | 22.40 simulated s
+sea | disturbed | 3/3 samples | 21.75 simulated s
+PASS 64/64 source-matched bilingual instruments; sampling, disable/re-enable, compatibility, wet GNSS rejection, probe insertion, heading/position/range/vertical fallback and stop; 8/8 missions completed.

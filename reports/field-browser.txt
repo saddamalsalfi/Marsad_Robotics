@@ -1,0 +1,7 @@
+Low load / 10s: 2.8 s　H1 · Onset / Below the laser plane LiDAR 12.0 m　/　RGB-D 1.7 m (memory)
+Low frames nearer than LiDAR: 23　·　Robot contacts: 0　·　Yield/contact time: 2.1 s 8.0 s　Yield　•　LiDAR 12.0 m / D 3.0 m
+0.1 s　Drive　•　LiDAR 12.0 m / D —
+Rendered replay / same ledger and sensor metrics: PASS
+Incident / 10s: 7.8 s　H1 · Contact / Traffic incidents
+3.5 s　H1 · Onset / Traffic incidents
+PASS incident contact, fresh seed, Arabic/English, sensor fault stop, mobile bounds.

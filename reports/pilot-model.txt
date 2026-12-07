@@ -1,0 +1,1 @@
+PASS authority, neutral takeover, independent axes, speed limits, reverse creep, dead-man, stale input, forward clearance, latched stop, fresh input on fault recovery, vertical gate and handback.

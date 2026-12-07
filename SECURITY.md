@@ -1,0 +1,7 @@
+# Security and privacy
+
+This simulator is for local experiments. The Python helper binds to loopback, serves files from its directory and rejects directory listings. The map proxy contacts a fixed OSM endpoint. Loopback is not authentication: do not put secrets, private data or a real deployment behind this helper. Do not expose the development directory through a public tunnel. In particular, directory-list denial does not protect a known filename.
+
+Enter a restricted **browser** Maps key only through the map dialog. A browser key is visible to its client; limit it to the required API and origins. Custom regions disclose coordinates to OSM and Google features make requests to Google. Prefer the offline samples for private demonstrations. Browser tests use temporary local profiles and a remote-debugging port; do not point them at a personal browser profile.
+
+**Reporting:** no public repository or verified security mailbox was supplied. Report privately to the project owner via your existing trusted channel. Once a repository exists, use GitHub private vulnerability reporting if the maintainer enables it. Do not open a public issue containing credentials, precise private locations or identifiable recordings. Send the affected entry point, observed impact and a redacted test case. If a real key was disclosed, revoke or rotate it at the provider and review usage. Supported release versions are not yet defined.

@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.png binary
+# Integrity-sensitive sources are hashed by rollback scripts; do not translate bytes.
+geo.html -text
+geo-v1.html -text
+index.html -text
+tower-v9.html -text
+vendor/three.min.js -text

@@ -1,0 +1,4 @@
+A/B: same recorded low-load scene, 10.0 simulated seconds
+DEPTH ON | LiDAR 12.0 m　/　RGB-D 1.7 m (memory) | Low frames nearer than LiDAR: 23　·　Robot contacts: 0　·　Yield/contact time: 2.1 s | Speed 0.0 m/s | 8.0 s　Yield　•　LiDAR 12.0 m / D 3.0 m; 0.1 s　Drive　•　LiDAR 12.0 m / D —
+DEPTH OFF | LiDAR 12.0 m　/　RGB-D — | Low frames nearer than LiDAR: 0　·　Robot contacts: 0　·　Yield/contact time: 0.0 s | Speed 1.0 m/s | 0.1 s　Drive　•　LiDAR 12.0 m / D —
+PASS matched tape and actual rendered sensor ablation.

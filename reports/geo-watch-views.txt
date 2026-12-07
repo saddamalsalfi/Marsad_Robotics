@@ -1,0 +1,1 @@
+PASS Google map and WebGL feed concurrently visible (mock Google SDK); five distinct camera poses at frozen mission time, feed enlargement/off, tracked pedestrian, scan-fault stop and recovery, yielding, mobile bounds and Arabic/English. Not a live Google authentication test.

@@ -1,0 +1,3 @@
+index.html / heading and tab / AR > EN > AR / mobile: OK
+fleet.html / heading and tab / AR > EN > AR / mobile: OK
+Legacy viewers: branded; runtime errors: 0

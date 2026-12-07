@@ -1,0 +1,3 @@
+aden: 281 road segments, 930 footprints; 158.1 m; arrived in 64.70 simulated s.
+paris: 4282 road segments, 551 footprints; 160.3 m; arrived in 65.60 simulated s.
+PASS projection, bounded segments, off-road and private road rejection, one-way routing, disconnected endpoints, no synthetic replacement.

@@ -1,0 +1,1 @@
+PASS Google adapter CONTRACT (mock SDK only): clicked area center, search selection, site bounds, clicked start and destination, route overlay, robot marker and panorama controls. Not a live Google service test.

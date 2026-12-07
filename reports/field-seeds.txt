@@ -1,0 +1,4 @@
+12 independent seeds x 180 simulated seconds; all 7 families in every run; 12 unique tapes.
+Starts: {"fork":36,"low":33,"blind":30,"incident":34,"gate":34,"amr":34,"mist":34} traffic impacts: 34
+All 12 same-input reruns and all 12 tapes replayed identically (replay observer offset: 49 m).
+Depth fixture: flat ground rejected; low load at 4.63 m, 10 samples; outside laser plane; short memory and reset PASS.

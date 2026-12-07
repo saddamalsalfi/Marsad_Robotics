@@ -1,0 +1,18 @@
+Types [
+  [ 'bike', 1, '6.0' ],
+  [ 'auto', 2, '10.0' ],
+  [ 'person', 4, '8.7' ],
+  [ 'person', 3, '9.8' ],
+  [ 'red', null, '10.0' ]
+]
+Tracks السرعة 1.10 م/ث · اتجاه 1° من الشرق · رصد مؤكّد Risk عبور شخص خلال 1.5 ث
+ADE / FDE (م) · الأعلى: 0.39 / 1.21 · السرعة الثابتة: 0.37 / 1.21 · الأفضل لاحقًا: 0.39 / 1.21
+PASS six independent live fault gates, missing samples, 2D only without depth, fail-stop and restoration
+Queue frame: تقارب مع مركبة #1 خلال 1.6 ث؛ ازدحام مرجّح: 3 مركبات بطيئة أمامية؛ تقارب مع مركبة #7 خلال 3.5 ث؛ إشارة حمراء · يُتوقع انتظار؛ التالي إشارة خضراء خلال ≤ 8.0 ث
+PASS weather switching, incident at 3.6 s, impact interlock
+PASS fullscreen API enter and exit
+viewport 1366 768 [ 1366, 768, 1366, 768, 421 ]
+viewport 1024 600 [ 1024, 600, 1024, 600, 269 ]
+viewport 390 844 [ 390, 844, 390, 844, 523 ]
+viewport 740 360 [ 740, 360, 740, 360, 132 ]
+PASS no page overflow on four viewport sizes; no runtime exceptions

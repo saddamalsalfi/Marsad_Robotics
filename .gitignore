@@ -1,0 +1,20 @@
+# Local-only credentials and configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+# Generated output; reports/ is intentional reference evidence
+/artifacts/
+/coverage/
+*.log
+*.zip
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
